@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EcoPaso - Calzado Deportivo Sostenible</title>
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<div class="page">
+  <header class="top">
+    <h1>🌿 EcoPaso</h1>
+    <nav><a href="#" data-f="">Inicio</a><a href="#" data-f="Running">Running</a><a href="#">Carrito</a></nav>
+  </header>
+  <div>
+    <section class="hero">
+      <div>
+        <h2>Camina ligero, cuida el planeta</h2>
+        <p>Nuestro producto estrella: <b>EcoRun Olivo</b>, hecho con materiales reciclados.</p>
+        <a class="btn-cta" href="#productos">Comprar ahora</a>
+      </div>
+      <div class="img">EcoRun Olivo 👟</div>
+    </section>
+    <nav class="cats">
+      <a href="#" data-f="">Todos</a>
+      <a href="#" data-f="Running">Running</a>
+      <a href="#" data-f="Urbano">Urbano</a>
+      <a href="#" data-f="Trekking">Trekking</a>
+    </nav>
+    <main id="productos">
+      <h3>Productos destacados</h3>
+      <div class="grid">
+      <article class="card" data-cat="Running">
+        <div class="foto olivo">👟</div>
+        <div class="body">
+          <span class="cat">Running</span>
+          <strong>EcoRun Olivo</strong>
+          <span>Suela de caucho reciclado y malla de botellas PET.</span>
+          <span class="precio">$1299.00 MXN</span>
+          <span class="badge disponible">Disponible</span>
+          <a class="btn-cta" href="#">Comprar ahora</a>
+        </div>
+      </article>
+      <article class="card" data-cat="Urbano">
+        <div class="foto cielo">👟</div>
+        <div class="body">
+          <span class="cat">Urbano</span>
+          <strong>Brisa Urbana</strong>
+          <span>Tenis casual con algodón orgánico.</span>
+          <span class="precio">$1099.00 MXN</span>
+          <span class="badge pocas">Pocas unidades (3)</span>
+          <a class="btn-cta" href="#">Comprar ahora</a>
+        </div>
+      </article>
+      <article class="card" data-cat="Trekking">
+        <div class="foto olivo">👟</div>
+        <div class="body">
+          <span class="cat">Trekking</span>
+          <strong>Sendero Trail</strong>
+          <span>Agarre para montaña, materiales biodegradables.</span>
+          <span class="precio">$1599.00 MXN</span>
+          <span class="badge agotado">Agotado</span>
+          <button class="btn-cta" disabled>No disponible</button>
+        </div>
+      </article>
+      <article class="card" data-cat="Urbano">
+        <div class="foto cielo">👟</div>
+        <div class="body">
+          <span class="cat">Urbano</span>
+          <strong>Nube Verde</strong>
+          <span>Ligero, vegano y sin pegamentos tóxicos.</span>
+          <span class="precio">$999.00 MXN</span>
+          <span class="badge disponible">Disponible</span>
+          <a class="btn-cta" href="#">Comprar ahora</a>
+        </div>
+      </article>
+      <article class="card" data-cat="Running">
+        <div class="foto cielo">👟</div>
+        <div class="body">
+          <span class="cat">Running</span>
+          <strong>Rio Flex</strong>
+          <span>Amortiguación de espuma de caña de azúcar.</span>
+          <span class="precio">$1399.00 MXN</span>
+          <span class="badge pocas">Pocas unidades (4)</span>
+          <a class="btn-cta" href="#">Comprar ahora</a>
+        </div>
+      </article>
+      <article class="card" data-cat="Trekking">
+        <div class="foto olivo">👟</div>
+        <div class="body">
+          <span class="cat">Trekking</span>
+          <strong>Pino Alto</strong>
+          <span>Bota baja impermeable de corcho y cáñamo.</span>
+          <span class="precio">$1799.00 MXN</span>
+          <span class="badge disponible">Disponible</span>
+          <a class="btn-cta" href="#">Comprar ahora</a>
+        </div>
+      </article>
+      </div>
+    </main>
+  </div>
+  <footer>© 2026 EcoPaso - Calzado deportivo sostenible</footer>
+</div>
+<script>
+document.querySelectorAll('[data-f]').forEach(function(a){
+  a.addEventListener('click',function(e){
+    e.preventDefault();
+    var f=a.getAttribute('data-f');
+    document.querySelectorAll('.card').forEach(function(c){
+      c.style.display=(!f||c.dataset.cat===f)?'':'none';
+    });
+  });
+});
+</script>
+</body>
+</html>
