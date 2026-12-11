@@ -70,3 +70,5 @@ table.carrito img{width:70px;height:70px;object-fit:cover;border-radius:8px}
 .confirmada{background:var(--color-success-bg);border:2px solid var(--color-success);border-radius:var(--radius);padding:24px;max-width:700px;margin:0 auto}
 .confirmada h2{color:var(--color-success);margin-top:0}
 @media(max-width:700px){.envio{grid-template-columns:1fr}}
+header.top h1 a.logo{color:#fff;text-decoration:none}
+header.top h1 a.logo:hover{opacity:.85}

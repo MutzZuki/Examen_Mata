@@ -17,7 +17,7 @@
 <body>
 <div class="page">
   <header class="top">
-    <h1>🌿 EcoPaso</h1>
+    <h1><a class="logo" href="index.jsp">🌿 EcoPaso</a></h1>
     <nav><a href="index.jsp">Inicio</a><a href="index.jsp?cat=Running">Running</a><a href="carrito.jsp">🛒 Carrito (<%=nCar%>)</a></nav>
   </header>
   <div>
