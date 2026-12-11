@@ -53,3 +53,12 @@ footer{background:var(--color-primary-dark);color:#fff;padding:20px 32px;text-al
 .card .foto img{width:100%;height:100%;object-fit:cover;display:block}
 .hero{background:linear-gradient(90deg,rgba(244,248,243,.92) 0%,rgba(244,248,243,.7) 40%,rgba(244,248,243,0) 70%),url(../img/banner.jpg) center/cover no-repeat;grid-template-columns:1fr;min-height:360px;align-content:center}
 .hero>div{max-width:520px}
+.aviso{background:var(--color-danger-bg);color:var(--color-danger);padding:12px;border-radius:8px;font-weight:600}
+.ok{background:var(--color-success-bg);color:var(--color-success);padding:12px;border-radius:8px;font-weight:600}
+table.carrito{width:100%;border-collapse:collapse;background:var(--color-surface);border-radius:var(--radius);overflow:hidden}
+table.carrito th{background:var(--color-primary);color:#fff;text-align:left;padding:10px}
+table.carrito td{padding:10px;border-bottom:1px solid #e3e9de}
+table.carrito img{width:70px;height:70px;object-fit:cover;border-radius:8px}
+.total{text-align:right;font-size:1.4rem;font-weight:700;margin:16px 0}
+.acciones{display:flex;gap:12px;justify-content:flex-end;flex-wrap:wrap}
+.btn-sec{display:inline-block;background:var(--color-secondary);color:var(--color-primary-dark);border-radius:8px;padding:12px 22px;font-weight:700;text-decoration:none}
