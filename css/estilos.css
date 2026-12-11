@@ -62,3 +62,11 @@ table.carrito img{width:70px;height:70px;object-fit:cover;border-radius:8px}
 .total{text-align:right;font-size:1.4rem;font-weight:700;margin:16px 0}
 .acciones{display:flex;gap:12px;justify-content:flex-end;flex-wrap:wrap}
 .btn-sec{display:inline-block;background:var(--color-secondary);color:var(--color-primary-dark);border-radius:8px;padding:12px 22px;font-weight:700;text-decoration:none}
+.envio{background:var(--color-surface);padding:20px;border-radius:var(--radius);display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px}
+.envio h3{grid-column:1/-1;margin:0}
+.envio label{display:flex;flex-direction:column;font-weight:600;gap:4px}
+.envio input{padding:10px;border:1px solid #9aa58a;border-radius:8px;font-size:1rem}
+.envio .acciones{grid-column:1/-1}
+.confirmada{background:var(--color-success-bg);border:2px solid var(--color-success);border-radius:var(--radius);padding:24px;max-width:700px;margin:0 auto}
+.confirmada h2{color:var(--color-success);margin-top:0}
+@media(max-width:700px){.envio{grid-template-columns:1fr}}

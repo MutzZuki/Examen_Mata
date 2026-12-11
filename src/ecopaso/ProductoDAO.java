@@ -40,7 +40,7 @@ public class ProductoDAO {
         return l;
     }
     /** Confirma la compra: descuenta stock y guarda pedido. Devuelve id del pedido. */
-    public static int comprar(Map<Integer, Integer> carrito) throws SQLException {
+    public static int comprar(Map<Integer, Integer> carrito, String nombre, String direccion, String telefono) throws SQLException {
         Connection cn = Conexion.getConexion();
         try {
             cn.setAutoCommit(false);
@@ -58,8 +58,8 @@ public class ProductoDAO {
                     total += sub;
                     det.add(new Object[]{e.getKey(), e.getValue(), sub});
                 }
-                PreparedStatement ip = cn.prepareStatement("INSERT INTO eco_pedido(fecha,total) VALUES(NOW(),?)", Statement.RETURN_GENERATED_KEYS);
-                ip.setDouble(1, total); ip.executeUpdate();
+                PreparedStatement ip = cn.prepareStatement("INSERT INTO eco_pedido(fecha,total,nombre,direccion,telefono) VALUES(NOW(),?,?,?,?)", Statement.RETURN_GENERATED_KEYS);
+                ip.setDouble(1, total); ip.setString(2, nombre); ip.setString(3, direccion); ip.setString(4, telefono); ip.executeUpdate();
                 ResultSet k = ip.getGeneratedKeys(); k.next();
                 int pid = k.getInt(1);
                 for (Object[] d : det) {

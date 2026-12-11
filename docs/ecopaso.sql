@@ -22,7 +22,10 @@ CREATE TABLE eco_producto (
 CREATE TABLE eco_pedido (
   id INT AUTO_INCREMENT PRIMARY KEY,
   fecha DATETIME NOT NULL,
-  total DECIMAL(10,2) NOT NULL
+  total DECIMAL(10,2) NOT NULL,
+  nombre VARCHAR(100),
+  direccion VARCHAR(255),
+  telefono VARCHAR(20)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
 
 CREATE TABLE eco_detalle_pedido (
