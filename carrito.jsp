@@ -25,7 +25,7 @@
     }
   } catch (Exception e) { err = e.getMessage(); }
   if (session.getAttribute("flash") != null) { err = (String) session.getAttribute("flash"); session.removeAttribute("flash"); }
-  double total = 0;
+  double total = 0; int nCar = 0; for (int q : car.values()) nCar += q;
 %>
 <!DOCTYPE html>
 <html lang="es">
@@ -37,10 +37,11 @@
 </head>
 <body>
 <div class="page">
-  <header class="top"><h1>🌿 EcoPaso</h1><nav><a href="index.jsp">Inicio</a><a href="carrito.jsp">🛒 Carrito</a><a href="diagramas.html">Diagramas</a></nav></header>
+  <header class="top"><h1>🌿 EcoPaso</h1><nav><a href="index.jsp">Inicio</a><a href="carrito.jsp">🛒 Carrito (<%=nCar%>)</a></nav></header>
   <div></div>
   <main>
     <h3>🛒 Tu carrito de compra</h3>
+    <p><strong>Productos en el carrito: <%=nCar%></strong> (<%=car.size()%> diferentes)</p>
     <% if (msg != null) { %><p class="ok"><%=msg%></p><% } %>
     <% if (err != null) { %><p class="aviso"><%=err%></p><% } %>
     <% if (car.isEmpty()) { %>
