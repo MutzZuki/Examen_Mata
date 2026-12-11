@@ -24,7 +24,6 @@
         <p>Nuestro producto estrella: <b>EcoRun Olivo</b>, hecho con materiales reciclados.</p>
         <a class="btn-cta" href="#productos">Comprar ahora</a>
       </div>
-      <div class="img">EcoRun Olivo 👟</div>
     </section>
     <nav class="cats">
       <a href="index.jsp">Todos</a>

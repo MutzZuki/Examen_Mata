@@ -51,3 +51,5 @@ footer{background:var(--color-primary-dark);color:#fff;padding:20px 32px;text-al
 @media(max-width:700px){.hero{grid-template-columns:1fr}}
 .card .foto{padding:0;height:200px}
 .card .foto img{width:100%;height:100%;object-fit:cover;display:block}
+.hero{background:linear-gradient(90deg,rgba(244,248,243,.92) 0%,rgba(244,248,243,.7) 40%,rgba(244,248,243,0) 70%),url(../img/banner.jpg) center/cover no-repeat;grid-template-columns:1fr;min-height:360px;align-content:center}
+.hero>div{max-width:520px}
