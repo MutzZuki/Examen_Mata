@@ -41,7 +41,7 @@
           Producto p = ProductoDAO.buscar(e.getKey());
           if (p != null) { double sub = p.getPrecio()*e.getValue(); totalPagado += sub; resumen.add(e.getValue() + " x " + p.getNombre() + " - $" + String.format("%.2f", sub)); }
         }
-        pedido = ProductoDAO.comprar(car, vNombre, vDir, vTel);
+        pedido = PedidoDAO.confirmar(car, vNombre, vDir, vTel);
         car.clear();
         confirmada = true; checkout = false;
       }
