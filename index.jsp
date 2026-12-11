@@ -36,7 +36,7 @@
       <% for (Producto p : todos) {
            if (cat != null && !cat.equals(p.getCategoria())) continue; %>
         <article class="card">
-          <div class="foto <%=p.getColor()%>">👟</div>
+          <div class="foto <%=p.getColor()%>"><img src="img/<%=p.getId()%>.jpg" alt="<%=p.getNombre()%>"></div>
           <div class="body">
             <span class="cat"><%=p.getCategoria()%></span>
             <strong><%=p.getNombre()%></strong>
